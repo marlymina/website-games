@@ -1,0 +1,50 @@
+@media (max-width: 991px) {
+    .my-custom-container {
+        padding-left: 20px !important;
+        padding-right: 20px !important;
+    }
+
+    header.vh-100 {
+        height: auto !important;
+        min-height: 100vh;
+        padding-top: 130px !important;
+        padding-bottom: 60px !important;
+    }
+
+    .gaming-title, 
+    header p {
+        text-align: center !important;
+    }
+
+    header .d-flex.gap-2 {
+        justify-content: center !important;
+    }
+
+    .gaming-title {
+        font-size: 2rem !important;
+    }
+
+    .custom-badge {
+        left: -10px !important;
+        bottom: -30px !important;
+        transform: none !important;
+    }
+
+    .style-hero-wrapper {
+        margin-right: 0 !important;
+        margin-top: 20px;
+    }
+}
+
+
+
+@media (min-width: 576px) and (max-width: 991px) {
+    .custom-games-carousel .carousel-item .row > div:nth-child(3) {
+        display: none !important;
+    }
+    
+    .custom-games-carousel .carousel-item .row > div {
+        flex: 0 0 50% !important;
+        max-width: 50% !important;
+    }
+}
